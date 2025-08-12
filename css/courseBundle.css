@@ -1,0 +1,243 @@
+.courseBundle{
+    padding: 45px 0;
+}
+.courseBundle-title{
+    font-family: 'Furore';
+    font-size: 48px;
+    line-height: 120%;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    text-shadow: -1px 1px 6px rgba(255, 255, 255, 0.5);
+    margin-bottom: 24px;
+}
+.courseBundle-wrap{
+    display: flex;
+    width: 100%;
+    background: linear-gradient(0deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.05)), rgba(19, 129, 241, 0.12);
+    border-radius: 4px;
+    border: solid 1px rgba(255, 255, 255, 0.05);
+    padding: 32px 32px;
+    gap: 48px;
+}
+.courseBundle-col__left{
+    max-width: 860px;
+    width: 100%;
+}
+.courseBundle-col__right{
+    max-width: 340px;
+    width: 100%;
+    flex-shrink: 0;
+}
+.courseBundle-inner__wrap{
+    display: flex;
+    gap: 76px;
+}
+.courseBundle-info__item{
+    position: relative;
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+.courseBundle-info__item:last-of-type:before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -38px;
+    width: 1px;
+    height: 100%;
+    background: #83E1FF;
+}
+.courseBundle-info__item-title{
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 16px;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 120%;
+}
+.courseBundle-info__item-txt{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 160%;
+    padding-bottom: 15px;
+}
+.courseBundle-info__item-price{
+    align-self: flex-end;
+    padding-top: 10px;
+}
+.courseBundle-info__item-price-parts{
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 4px;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 120%;
+}
+.courseBundle-info__item-price-all{
+    display: inline-block;
+    width: 100%;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 140%;
+    color: var(--piruz);
+}
+.courseBundle-item__pay{
+    padding: 32px;
+    background: linear-gradient(0deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.05)), rgba(131, 225, 255, 0.12);
+    border-radius: 4px;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+}
+.courseBundle-item__pay-priceFrom{
+    display: inline-block;
+    margin-bottom: 12px;
+    width: 100%;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 120%;
+}
+.courseBundle-item__pay-price{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 16px;
+}
+.courseBundle-item__pay-price strong{
+    display: inline-block;
+    width: 100%;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+.courseBundle-item__pay-btn{
+    margin: 8px 0;
+    width: 100%;
+}
+.courseBundle-item__pay-agree{
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 160%;
+}
+.courseBundle-item__pay-agree a{
+    text-decoration: underline;
+    color: rgba(255, 255, 255, 0.8);
+}
+.courseBundle-item__pay-agree a:hover{
+    color: var(--piruz);
+}
+
+@media (max-width: 1200px) {
+    .courseBundle-wrap{
+        flex-wrap: wrap;
+        gap: 32px;
+    }
+    .courseBundle-col__left,
+    .courseBundle-col__right{
+        max-width: 100%;
+    }
+    .courseBundle-col__left{
+        order: 2;
+    }
+    .courseBundle-col__right{
+        order: 1;
+    }
+    .courseBundle-item__pay{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: nowrap;
+        gap: 20px;
+    }
+    .courseBundle-item__pay-btn-wrap{
+        max-width: 288px;
+    }
+}
+@media (max-width: 1024px) {
+    .courseBundle-col__left{
+        order: 1;
+    }
+    .courseBundle-col__right{
+        order: 2;
+    }
+    .courseBundle-title{
+        margin-bottom: 16px;
+        font-size: 34px;
+    }
+    .courseBundle-wrap{
+        padding: 18px 18px;
+    }
+    .courseBundle-inner__wrap{
+        gap: 48px;
+    }
+    .courseBundle-info__item:last-of-type:before{
+        left: -24px;
+    }
+    .courseBundle-info__item-title{
+        margin-bottom: 12px;
+        font-size: 20px;
+    }
+    .courseBundle-info__item-price-parts{
+        font-size: 20px;
+    }
+    .courseBundle-info__item-price-all{
+        font-size: 14px;
+    }
+    .courseBundle-item__pay{
+        padding: 24px 24px;
+        gap: 0;
+        flex-wrap: wrap;
+    }
+    .courseBundle-item__pay-price-wrap{
+        width: 100%;
+    }
+    .courseBundle-item__pay-priceFrom{
+        font-size: 24px;
+        margin-bottom: 8px;
+    }
+    .courseBundle-item__pay-price{
+        font-size: 14px;
+    }
+    .courseBundle-item__pay-price strong{
+        width: auto;
+    }
+    .courseBundle-item__pay-btn-wrap{
+        max-width: 100%;
+        width: 100%;
+    }
+}
+@media (max-width: 767px){
+    .courseBundle-title{
+        font-size: 24px;
+    }
+    .courseBundle-wrap{
+        gap: 24px;
+    }
+    .courseBundle-inner__wrap{
+        flex-wrap: wrap;
+    }
+    .courseBundle-info__item:last-of-type:before{
+        left: 0;
+        top: -24px;
+        height: 1px;
+        width: 100%;
+    }
+    .courseBundle-info__item{
+        display: inline-block;
+    }
+    .courseBundle-info__item-txt{
+        font-size: 14px;
+    }
+    .courseBundle-info__item-price{
+        padding-top: 3px;
+    }
+    .courseBundle-item__pay{
+        padding: 16px 16px;
+    }
+    .courseBundle-item__pay-price strong{
+        width: 100%;
+    }
+}
